@@ -1,0 +1,23 @@
+# Python / Conda
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+# Conda envs
+env/
+*.conda
+
+# Checkpoints / logs
+HATs/outputs/
+HATs/snapshots_2D/
+*.pth
+*.pt
+
+# Local data
+HATs/pas-gtuft-data*/
+HATs/data/pas_gtuft/raw/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
